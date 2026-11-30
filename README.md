@@ -206,14 +206,10 @@ lampirkan profil, key WARP/SSH, UUID, password, atau link `mtvpn://` pribadi.
 - Telegram: [@mehonk_cs](https://t.me/mehonk_cs)
 - Channel: [@makhluktunnel_ch](https://t.me/makhluktunnel_ch)
 
-## Source dan lisensi
+## lisensi
 
-Source aplikasi MT-VPN dan core mt-box berada di
-[MakhlukTunnel/xray-rust](https://github.com/MakhlukTunnel/xray-rust).
-Instruksi build dan dokumentasi pengembangan mengikuti repositori source
-tersebut. Repositori MT-VPN menyediakan halaman unduhan rilis dan panduan
+Repositori MT-VPN menyediakan halaman unduhan rilis dan panduan
 penggunaan aplikasi.
 
-Source menggunakan [Mozilla Public License 2.0](https://github.com/MakhlukTunnel/xray-rust/blob/main/LICENSE).
 Atribusi dan lisensi komponen/data pihak ketiga tetap berlaku; teks lisensi
 yang dibundel tersedia di **Tentang → Kredit & lisensi** pada aplikasi.
