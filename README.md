@@ -206,10 +206,9 @@ lampirkan profil, key WARP/SSH, UUID, password, atau link `mtvpn://` pribadi.
 - Telegram: [@mehonk_cs](https://t.me/mehonk_cs)
 - Channel: [@makhluktunnel_ch](https://t.me/makhluktunnel_ch)
 
-## lisensi
+## Lisensi
 
-Repositori MT-VPN menyediakan halaman unduhan rilis dan panduan
-penggunaan aplikasi.
+Repositori MT-VPN menyediakan halaman unduhan rilis dan panduan penggunaan aplikasi.
 
 Atribusi dan lisensi komponen/data pihak ketiga tetap berlaku; teks lisensi
 yang dibundel tersedia di **Tentang → Kredit & lisensi** pada aplikasi.
