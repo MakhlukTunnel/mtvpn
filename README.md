@@ -32,8 +32,8 @@ Root/Shizuku/helper ADB untuk koneksi VPN biasa.
 | VLESS | RAW/TCP, WebSocket, HTTPUpgrade, gRPC, XHTTP, mKCP, SlowDNS/DNSTT |
 | VMess | RAW/TCP, WebSocket, HTTPUpgrade, gRPC, XHTTP, mKCP, SlowDNS/DNSTT |
 | Trojan | RAW/TCP, WebSocket, HTTPUpgrade, gRPC, XHTTP, mKCP, SlowDNS/DNSTT |
-| SOCKS5 | RAW/TCP, WebSocket, HTTPUpgrade, gRPC, XHTTP, mKCP, SlowDNS/DNSTT |
-| HTTP CONNECT | RAW/TCP, WebSocket, HTTPUpgrade, gRPC, XHTTP, mKCP, SlowDNS/DNSTT |
+| SOCKS5 | RAW/TCP, SlowDNS/DNSTT |
+| HTTP CONNECT | RAW/TCP, SlowDNS/DNSTT |
 | Hysteria 2 | Transport Hysteria 2 berbasis QUIC/TLS |
 | MASQUE | CONNECT-IP melalui HTTP/3 atau HTTP/2 dengan TLS |
 
